@@ -1,0 +1,20 @@
+{
+  "name": "ezsnmp_data_logger",
+  "package": "ezsnmp-data-logger",
+  "version": "1.0.0",
+  "title": "مكتبة ezsnmp_data_logger — مكتبة ezsnmp_data_logger للغة APL للغة APL",
+  "description": "مكتبة ezsnmp_data_logger للغة APL. كلمات عربية للغة APL تلف حزمة ezsnmp_data_logger.",
+  "entry": "ezsnmp_data_logger_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ezsnmp-data-logger"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ezsnmp_data_logger"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ezsnmp_data_logger"
+}
