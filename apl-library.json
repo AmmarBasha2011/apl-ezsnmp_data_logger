@@ -2,7 +2,7 @@
   "name": "ezsnmp_data_logger",
   "package": "ezsnmp-data-logger",
   "version": "1.0.0",
-  "title": "مكتبة ezsnmp_data_logger — مكتبة ezsnmp_data_logger للغة APL للغة APL",
+  "title": "مكتبة ezsnmp_data_logger للغة APL",
   "description": "مكتبة ezsnmp_data_logger للغة APL. كلمات عربية للغة APL تلف حزمة ezsnmp_data_logger.",
   "entry": "ezsnmp_data_logger_funcs.py",
   "license": "PSF-2.0",
